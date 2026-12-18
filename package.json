@@ -1,0 +1,10 @@
+{
+  "name": "zhihui-jian",
+  "version": "1.0.0",
+  "description": "智会简 —— 基于 DeepSeek Harness 的会议纪要助手插件",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0"
+  }
+}

@@ -1,0 +1,23 @@
+# ===== 敏感信息（绝对不能提交）=====
+.env
+auth_cookies.txt
+*.credentials.yaml
+
+# ===== 依赖目录（体积大、可重新安装）=====
+node_modules/
+.venv/
+
+# ===== 运行时生成的纪要（保留 examples/ 里的示例即可）=====
+会议纪要/
+
+# ===== 临时音频与中间文件 =====
+*.wav
+*.m4a
+*.mp3
+real_transcript.txt
+test_*.mjs
+_dated_*
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
